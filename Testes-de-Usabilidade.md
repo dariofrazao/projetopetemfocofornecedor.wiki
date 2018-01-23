@@ -17,7 +17,7 @@ Nesta página estão os links para acesso aos testes de usabilidade aplicados em
   * [Roteiro e Resultados](https://drive.google.com/open?id=1cTikyGppq50vhvjieUYI1J7W9tZA1hRA)
   * [Respostas do formulário](https://drive.google.com/open?id=1XGNf5ewC5ro6u0r9xQ9T8WySgddlTqK1)  
 
-* Release 4 - Histórias de Usuário: #154386460, #154386697, #154386717, #154498119, #154498125, #154500342, #154500348, #152257365, #152261308, #152261563, #154497594, #154504987, #152257146, #152262056
+* Release 4 - Histórias de Usuário: #152262056
 
   * [Vídeos](https://drive.google.com/open?id=132c9QZbw3AUdwRc0YE8En_uuyWvSKeDe)
   * [Roteiro e Resultados](https://drive.google.com/open?id=1aX4PIcSj2VRWHq9nx01Os7nVHsnnLjrm)
